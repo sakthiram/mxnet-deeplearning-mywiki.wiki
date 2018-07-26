@@ -1,11 +1,10 @@
-Crash Course with GLUON:
+Crash Course with GLUON:  
 https://gluon.mxnet.io/index.html 
 ***
 
 **Q. Training a  model from scratch?**
 ***
 
-**Q. Training a model using pretrained weights for initial layers?**
-
-A. Transfer Learning link: 
+**Q. Training a model using pretrained weights for initial layers?**  
+A. Transfer Learning link:  
    https://gluon-cv.mxnet.io/build/examples_classification/transfer_learning_minc.html?highlight=trainer 
