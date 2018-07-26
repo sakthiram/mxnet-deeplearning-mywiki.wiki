@@ -1,4 +1,5 @@
-Crash Course with GLUON: https://gluon.mxnet.io/index.html  
+Crash Course with GLUON: https://mxnet.incubator.apache.org/api/python/gluon/gluon.html  
+Gluon Documentation: https://gluon.mxnet.io/index.html  
 Gluon Discussion page: https://discuss.mxnet.io/c/gluon
 ***
 
