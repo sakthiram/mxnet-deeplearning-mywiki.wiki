@@ -1,5 +1,5 @@
-Crash Course with GLUON:  
-https://gluon.mxnet.io/index.html 
+Crash Course with GLUON: https://gluon.mxnet.io/index.html  
+Gluon Discussion page: https://discuss.mxnet.io/c/gluon
 ***
 
 **Q. Training a  model from scratch?**
